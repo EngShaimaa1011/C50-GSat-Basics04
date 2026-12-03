@@ -25,6 +25,19 @@ namespace Task_03
             //Write a method called PrintWelcomeMessage that takes no parameters and prints"Welcome to the Library!".Call it from Main.
             PrintWelcomeMessage();
             #endregion
+
+            #region Question 4
+            // Write a method PrintBookTitle(string title) that prints "Book title: " + title. Call it with "Clean Code".
+                        PrintBookTitle("Clean Code");
+
+            static void PrintBookTitle(string title)
+            {
+                Console.WriteLine("Book title: " + title);
+            }
+
+            #endregion
+
+
         }
 
         #region Question 3 Method
@@ -35,6 +48,7 @@ namespace Task_03
         }
 
         #endregion
+
 
 
 
