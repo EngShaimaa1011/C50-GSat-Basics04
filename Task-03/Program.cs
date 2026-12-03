@@ -70,6 +70,22 @@ namespace Task_03
 
             #endregion
 
+            #region Question 7
+            // Rewrite the method from question 5 as AddBonusPagesByRef(ref int pages) using ref.
+          //  Call it and print pages afterward. How is the result different from question 5 ?
+                        int pagess = 400;
+
+            AddBonusPagesByRef(ref pagess);
+
+            Console.WriteLine(pagess);
+
+            static void AddBonusPagesByRef(ref int pagess)
+            {
+                pagess = pagess + 50;
+            }
+
+            #endregion
+
         }
 
         #region Question 3 Method
