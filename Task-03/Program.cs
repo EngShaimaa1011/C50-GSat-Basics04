@@ -105,6 +105,34 @@ namespace Task_03
 
             #endregion
 
+
+            #region Question 9
+            // Write a method bool TryGetPrice(string title, out double price) that returns true and sets
+           // price to 25.5 if title is "Clean Code", otherwise returns false and sets price to 0.Call it 2 and print the price if found
+
+            double price;
+
+            bool found = TryGetPrice("Clean Code", out price);
+
+            if (found)
+            {
+                Console.WriteLine(price);
+            }
+
+            static bool TryGetPrice(string title, out double price)
+            {
+                if (title == "Clean Code")
+                {
+                    price = 25.5;
+                    return true;
+                }
+
+                price = 0;
+                return false;
+            }
+
+            #endregion
+
         }
 
         #region Question 3 Method
