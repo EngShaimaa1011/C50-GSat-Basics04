@@ -133,6 +133,23 @@ namespace Task_03
 
             #endregion
 
+
+            #region Question 10
+            // Write a method PrintBookInfo(string title, int pages = 300) where pages is optional. Call
+          //  it once with only a title, and once passing both a title and pages.
+
+                        PrintBookInfo("Clean Code");
+
+            PrintBookInfo("C# in Depth", 500);
+
+            static void PrintBookInfo(string title, int pages = 300)
+            {
+                Console.WriteLine("Book title: " + title);
+                Console.WriteLine("Pages: " + pages);
+            }
+
+            #endregion
+
         }
 
         #region Question 3 Method
