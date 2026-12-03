@@ -1,4 +1,5 @@
 ﻿using System.Drawing;
+using System.Reflection;
 using static System.Runtime.InteropServices.JavaScript.JSType;
 
 namespace Task_03
@@ -143,6 +144,18 @@ namespace Task_03
             PrintBookInfo("C# in Depth", 500);
 
             static void PrintBookInfo(string title, int pages = 300)
+            {
+                Console.WriteLine("Book title: " + title);
+                Console.WriteLine("Pages: " + pages);
+            }
+
+            #endregion
+
+            #region Question 11
+            //Using the PrintBookInfo method from the question above, call it by naming the  parameters, passing pages before title.
+            PrintBookInfo(pages: 450, title: "Clean Code");
+
+            static void PrintBookInfoo(string title, int pages = 300)
             {
                 Console.WriteLine("Book title: " + title);
                 Console.WriteLine("Pages: " + pages);
