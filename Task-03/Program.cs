@@ -163,6 +163,25 @@ namespace Task_03
 
             #endregion
 
+            #region Question 12
+            //Write a method PrintAllTitles(params string[] titles) that prints each title on its own line. Call it with three book titles.
+
+            PrintAllTitles(
+                "Clean Code",
+                "C# in Depth",
+                "The Pragmatic Programmer"
+            );
+
+            static void PrintAllTitles(params string[] titles)
+            {
+                foreach (string title in titles)
+                {
+                    Console.WriteLine(title);
+                }
+            }
+
+            #endregion
+
         }
 
         #region Question 3 Method
