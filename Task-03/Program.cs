@@ -6,6 +6,7 @@ namespace Task_03
     {
         static void Main(string[] args)
         {
+
             #region Question 1
             // Create a one-dimensional array double[] prices with the values 25.5, 40.0, 33.75. Print  the second price(index 1).
             double[] prices = { 25.5, 40.0, 33.75 };
@@ -49,6 +50,22 @@ namespace Task_03
             static void AddBonusPages(int pages)
             {
                 pages = pages + 50;
+            }
+
+            #endregion
+
+            #region Question 6
+            //Write a method ApplyDiscount(double[] prices) that subtracts 5 from prices[0]. Call it
+          //  with double[] prices = { 25.5, 40.0 }; and print prices[0] afterward.What do you expect to see, and why?
+            double[] pricess = { 25.5, 40.0 };
+
+            ApplyDiscount(pricess);
+
+            Console.WriteLine(pricess[0]);
+
+            static void ApplyDiscount(double[] pricess)
+            {
+                pricess[0] = pricess[0] - 5;
             }
 
             #endregion
